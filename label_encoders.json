@@ -1,0 +1,60 @@
+{
+  "gender": {
+    "classes": [
+      "Female",
+      "Male"
+    ],
+    "mapping": {
+      "Female": 0,
+      "Male": 1
+    }
+  },
+  "ever_married": {
+    "classes": [
+      "No",
+      "Yes"
+    ],
+    "mapping": {
+      "No": 0,
+      "Yes": 1
+    }
+  },
+  "work_type": {
+    "classes": [
+      "Govt_job",
+      "Private",
+      "Self-employed",
+      "children"
+    ],
+    "mapping": {
+      "Govt_job": 0,
+      "Private": 1,
+      "Self-employed": 2,
+      "children": 3
+    }
+  },
+  "Residence_type": {
+    "classes": [
+      "Rural",
+      "Urban"
+    ],
+    "mapping": {
+      "Rural": 0,
+      "Urban": 1
+    }
+  },
+  "smoking_status": {
+    "classes": [
+      "Unknown",
+      "formerly smoked",
+      "never smoked",
+      "smokes"
+    ],
+    "mapping": {
+      "Unknown": 0,
+      "formerly smoked": 1,
+      "never smoked": 2,
+      "smokes": 3
+    }
+  }
+}
